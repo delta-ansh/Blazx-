@@ -1,0 +1,6 @@
+{
+  "name": "JEE Companion",
+  "description": "JEE Main and Advanced study notebook for Physics, Chemistry, and Maths with chapter weightage, backlog prerequisite paths, formulas, short notes, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
